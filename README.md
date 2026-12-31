@@ -36,6 +36,11 @@ The experiment runs in three stages:
 2. Stage 2 (Concentration and bandwidth): Qubit sweep ($n \in \{2, 4, 6, 8\}$) $\times$ bandwidth sweep ($\alpha \in [0.1, 1.0]$), plus a circuit depth sweep (`reps` $\in \{1, 2, 3\}$ at $n = 6$).
 3. Stage 3 (Few-shot learning curves): Training subset scaling ($N \in \{50, 100, 200, 500, 1000\}$) and geometric difference $g_{CQ}$.
 
+![Concentration and Rescue](results_qsvm_study/fig1_concentration_rescue.png)
+![Bandwidth Sensitivity](results_qsvm_study/fig2_bandwidth_sensitivity.png)
+![SMOTE vs Class-Weighting](results_qsvm_study/fig3_smote_vs_classweight.png)
+![Few-Shot Learning Curves and Geometric Difference](results_qsvm_study/fig4_learning_curve_geometry.png)
+
 ### Key Figures (`results_qsvm_study/`)
 
 - `fig1_concentration_rescue.png`: Test PR-AUC and off-diagonal kernel variance vs. qubit count ($n = 2 \to 8$).
