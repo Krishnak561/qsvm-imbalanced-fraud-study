@@ -1,0 +1,10 @@
+# Dataset (auto-downloaded via kagglehub; exceeds GitHub 100 MB limit)
+creditcard.csv
+*.zip
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
